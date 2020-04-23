@@ -5,7 +5,7 @@ CodeML allows for different codon models and assumptions.
 * **Branch models:** These models are useful for detecting positive selection acting on one particular lineage (branch) from the topology provided.
 
 | Parameter | Null hypothesis | Alternative hypothesis |
-| ------------- | ------------- | ------------- |
+| :---: | :---: | :---: |
 | model  | 0 | 2 |
 | NSites | 0 | 0 |
 | fix_omega | 0 | 0 |
