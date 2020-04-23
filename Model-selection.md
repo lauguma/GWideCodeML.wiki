@@ -6,4 +6,12 @@ CodeML allows for different codon models and assumptions.
 
 * **Site models:** These models allow estimation of different dN/dS among different sites within the same codon alignment provided assuming that selective pressure may not be acting at the same level along the whole protein.  
 
-* **branch-site models:** Under these models dN/dS ratio can vary among different sites in the same coding sequence and among different lineages of the topology provided. 
+* **Branch-site models:** Under these models dN/dS ratio can vary among different sites in the same coding sequence and among different lineages of the topology provided. 
+
+
+Models used in GWideCodeML
+
+| Primer encabezado | Segundo encabezado |
+| ------------- | ------------- |
+| Contenido de la celda  | Contenido de la celda  |
+| Contenido de la celda  | Contenido de la celda  |
