@@ -2,6 +2,8 @@ CodeML is a program contained in the PAML package and it is based on maximum lik
 
 CodeML allows for different codon models and assumptions.
 
+If you are not familiar with analyses implemented in the PAML package we highly recommend to check out its manual (http://abacus.gene.ucl.ac.uk/software/pamlDOC.pdf) before running this pipeline. 
+
 * **Branch models:** These models are useful for detecting positive selection acting on one particular lineage (branch) from the topology provided.
 
 | Parameter | Null hypothesis | Alternative hypothesis |
