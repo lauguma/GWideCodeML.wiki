@@ -4,7 +4,7 @@ CodeML allows for different codon models and assumptions.
 
 If you are not familiar with analyses implemented in the PAML package we highly recommend to check out its manual (http://abacus.gene.ucl.ac.uk/software/pamlDOC.pdf) before running this pipeline. 
 
-* **Branch models:** These models are useful for detecting positive selection acting on one particular lineage (branch) from the topology provided.
+* **Branch models:** These models allow dN/dS vary among branches in the phylogeny provided by the user. They are useful for detecting positive selection acting on particular lineages (branches). Null hypothesis of this model assumes that a same ratio dN/dS can be applied for all branches while alternative hypothesis considers that dN/dS may vary among particular branches specified in the topology provided using hashes (see Input Files section). If null hypothesis is rejected after performing LRT, it will be necessary to check dN/dS ratio estimated for the branches selected to see whether is greater than one or not to decide if there is positive selection acting on them. 
 
 | Parameter | Null hypothesis | Alternative hypothesis |
 | :---: | :---: | :---: |
