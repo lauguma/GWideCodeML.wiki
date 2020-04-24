@@ -18,8 +18,8 @@ If you are not familiar with analyses implemented in the PAML package we highly 
 
 | Parameter | Null hypothesis | Alternative hypothesis |
 | :---: | :---: | :---: |
-| model  | 0 | 2 |
-| NSites | 0 | 0 |
+| model  | 0 | 0 |
+| NSites | 2 | 1 |
 | fix_omega | 0 | 0 |
 | omega  | .4 | .4 |
 | ncatG  | 3 | 3 |  
