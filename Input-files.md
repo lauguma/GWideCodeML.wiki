@@ -27,3 +27,11 @@ GWideCodeML will take every alignment as input and create a folder in the workin
 **Warning**: if there are files not belonging to the analyses with the same extension in the working directory, please, move them to another location. 
 
 * **Species topology**: a species tree in NEWICK format must be provided. This tree will be unrooted and it will contain all the species analyzed in the study using the same genome tags contained in the aligned fasta files provided.
+Example:
+
+`(ZROU,(((TBLA,(TPHA,VPOL)),(((NDAI,NCAS),(KNAG,KAFR)),(((((SKUDCA111,(SKUDCR85,SKUDZP591)),SKUDIFO1802),(((SCERT73,SCERREF),(SCERYPS128,SCERY9)),SMIKIFO1815)),SUVACBS7001),CGLA))),(((LWAL,LTHE),LKLU),(KLAC,(ECYM,EGOS)))),TDEL);`
+
+* **Branch marks file**:
+
+
+
