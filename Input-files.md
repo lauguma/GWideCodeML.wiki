@@ -10,6 +10,7 @@ Locus tag / Gene name: gene identifier in the annotated sequenced genome.
 Examples:
 Codon alignment fasta file name: YDR301W.fa
 Fasta identifiers:
+
 ``
 >LKLU_SAKL0G09834g  
 >LTHE_KLTH0G05984g  
