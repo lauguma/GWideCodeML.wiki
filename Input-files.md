@@ -1,4 +1,3 @@
-# Preparing input files for running GWideCodeML.
 
 ## **Codon alignments database**.
 A database of codon aligned genes will be necessary for running the GWideCodeML pipeline. Each alignment file will contain codon aligned orthologous genes corresponding to different genomes.
