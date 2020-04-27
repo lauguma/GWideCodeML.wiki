@@ -10,17 +10,18 @@ Locus tag / Gene name: gene identifier in the annotated sequenced genome.
 Examples:
 Codon alignment fasta file name: YDR301W.fa
 Fasta identifiers:
->LKLU_SAKL0G09834g
->LTHE_KLTH0G05984g
->LWAL_Kwal47.18192
->SKUDCA111_G1139
->SCERT73_G1241
->SKUDIFO1802_G1124
->SKUDZP591_G1118
->SKUDCR85_G1114
->SCERYPS128_G2640
->SCERY9_G1313
-
+``
+>LKLU_SAKL0G09834g  
+>LTHE_KLTH0G05984g  
+>LWAL_Kwal47.18192  
+>SKUDCA111_G1139  
+>SCERT73_G1241  
+>SKUDIFO1802_G1124  
+>SKUDZP591_G1118  
+>SKUDCR85_G1114  
+>SCERYPS128_G2640  
+>SCERY9_G1313  
+``
 
 
 **Warning**: if there are files not belonging to the analyses with the same extension in the working directory, please, move them to another location. 
