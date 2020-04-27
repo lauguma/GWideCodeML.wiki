@@ -25,8 +25,12 @@ Example:
 
 `(ZROU,(((TBLA,(TPHA,VPOL)),(((NDAI,NCAS),(KNAG,KAFR)),(((((SKUDCA111,(SKUDCR85,SKUDZP591)),SKUDIFO1802),(((SCERT73,SCERREF),(SCERYPS128,SCERY9)),SMIKIFO1815)),SUVACBS7001),CGLA))),(((LWAL,LTHE),LKLU),(KLAC,(ECYM,EGOS)))),TDEL);`
 
-* **Branch marks file**: when the user selects branch or branch-site model, an additional text file providing the labels of the tree must be provided using the -branch option. An example of this file can be found at: 
-https://github.com/lauguma/GWideCodeML/blob/master/data/branches.txt
+* **Branch marks file**: when the user selects branch or branch-site model, an additional CSV text file providing the labels of the tree must be provided using the -branch option. An example of this file can be found at: 
+https://github.com/lauguma/GWideCodeML/blob/master/data/branches.txt  
+This CSV text file must contain all the genomes from the species tree provided followed by a number that will help the program to know the label of the different branches. All the genomes used as background species/outgroups must be indicated with a `0`. The next labels will depend on the model selected:  
+- Branch model. This model allows more than one branch is marked as a foreground branch. If the user wants to mark a branch leading to a whole clade (e.g. a species branch), all the genome tags belonging to this branch must be identified in the text file with the same number starting from `1`.
+
+- Branch-site model. GWideCodeML performs branch-site model testing only in one branch at the time. In this case, it will be only necessary to select the foreground branch by adding the number ´1´ to the genome tags belonging to this branch. Numbers up to `1` will be ignored and those genomes will be considered as outgroups. If the user wants to try branch-site model in more than one lineage we recommend repeating the same analyses by changing the branch marks file.
 
 
 
