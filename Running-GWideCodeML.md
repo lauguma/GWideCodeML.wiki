@@ -3,7 +3,7 @@ Options for GWideCodeML performance.
 Type `GWideCodeML.py` -h in the terminal to see the options:
 
 
-`
+```
 usage: GWideCodeML.py [-h] [-tree SPP_TREE] [-work_dir WD] [-cds SUFFIX]
                       [-p THREADS] [-model MODE] [-branch MARK] [-no_lrt]
                       [-omin MIN_OUT] [-cmin MIN_CLADE]
@@ -23,4 +23,4 @@ required arguments:
   -tree SPP_TREE   species tree in newick format
   -work_dir WD     working_dir
   -cds SUFFIX      codon alignment files extension
-`
+```
