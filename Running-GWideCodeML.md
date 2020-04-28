@@ -45,8 +45,11 @@ Please, visit INPUT files section for more information about the format of the f
 
 -no_lrt: the pipeline will stop when codeml finishes without performing Likelihood Ratio Tests. This option allow the user to analyze the results by their own.  
 
--omin: minimum number of outgroup sequences necessary for running _codeml_ on a particular gene. For using this option it is also necessary to provide a file about branch label information by using -branch option. This option allows the user to filter out genes having less than this number of outgroup sequences.  
+-omin: minimum number of outgroup sequences necessary for running _codeml_ on a particular gene. For using this option it is also necessary to provide a file about branch label information by using -branch option. This option allows the user to filter out genes having less than this number of outgroup sequences. The pipeline considers outgroup sequence all sequences whose genome tag is followed by a `0` in the branch labels text file.
 
--cmin: minimum number of clade-of-interest sequences necessary for running _codeml_ on a particular gene. 
+-cmin: minimum number of clade-of-interest sequences necessary for running _codeml_ on a particular gene. For using this option it is also necessary to provide a file about branch label information by using -branch option. This option allows the user to filter out genes having less than this number of sequences belonging to any clade-of-interest. The pipeline considers clade-of-interest sequence all sequences whose genome tag is followed by `1` in the branch labels text file.
+
+*Note: keep in mind that if -omin/-cmin values are not provided, the pipeline will read all fasta files and prune the species tree until the sequences are the same in both files.
+
 
 
