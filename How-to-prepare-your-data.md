@@ -10,6 +10,6 @@ Orthologous genes are genes that are present in different species and they have 
 ...
 
 ## Which format is necessary for GWideCodeML?
-
+![](https://github.com/lauguma/GWideCodeML/blob/develop/data/images/orthologs.jpg)
 
 
