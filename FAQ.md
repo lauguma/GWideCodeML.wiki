@@ -2,7 +2,10 @@
 
 * **Why GWideCodeml is not appropriate for analyzing duplicates (e.g. paralogs)?**
 
-
+We have decided not to allow duplicates for multiple reasons. 
+1. This package aims to be used to detect positive selection acting on branches leading to particular lineages or clades and therefore, the branch of interest are composed of different species/strains/individuals. A duplication event occurred at the tip of the tree should not influence the analysis when the studied branch is an internal one. 
+2. When multiple duplications occurred in a large family of proteins it is extremely hard to determine where the duplication had occurred.  
+3. In cases of duplication events involving a large number of genes such as a hybridization event, it is possible to analyze the data using our workflow. To do that, we recommend the users to name their duplicated orthologs with two different labels and treat them as if they were two different species. Then, they can use these same labels in the species tree.
 
 * **Why using a species tree instead of creating a species tree per gene analyzed?**
 
