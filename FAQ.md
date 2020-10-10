@@ -1,4 +1,5 @@
 ## Frequently Asked Questions
+* **When is recommended to use this workflow?**
 
 * **Why GWideCodeml is not appropriate for analyzing duplicates (e.g. paralogs)?**
 
