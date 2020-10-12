@@ -1,6 +1,7 @@
 ## Frequently Asked Questions
 
 * **Why GWideCodeML was created?**
+
 The aim of this package is to facilitate running _codeml_ in a genome-wide framework. 
 When annotating whole-genome sequences and identifying orthologs among different species it is very common to have multiple common orthologs that are present in all species while missing in others. This could be due because of a differential loss/conservation of orthologs in the species during their evolution. Differences in the quality of sequenced genomes might also cause that some of the orthologs are missing because they can't be annotated. 
 _Codeml_ is a program from the PAML package, based on maximum likelihood, and it is the gold standard in evolutionary biology studies for identifying positive selection events in genomic sequences. However, using _codeml_ in a genome-wide project can be challenging. Therefore, the aim of GWideCodeML is to facilitate the use of GWideCodeML in a set of genes, especially if not all the orthologs to be analyzed are conserved in all the species. 
