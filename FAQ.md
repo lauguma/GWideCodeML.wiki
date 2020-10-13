@@ -20,3 +20,12 @@ There are two reasons for pruning the topology instead of re-estimating a gene t
 However, we have implemented an option which allows checking for consistencies between the gene and the species tree in the foreground-branch (branch of interest) and reports it back to the user in case the species/individuals marked within that branch are not monophyletic. This will allow the user to determine if the species tree might be incorrect due to HGT, introgressions, hybridization processes...
 
 ### **References**
+
+Castresana J., 2007 Topological variation in single-gene phylogenetic trees. Genome Biol. 8(6):216.
+
+
+Jeffroy O, Brinkmann H, Delsuc F, Philippe H, 2006 Phylogenomics: the beginning of incongruence?. Trends Genet. 22: 225-231.
+
+
+Rokas A, Carroll SB, 2006 Bushes in the tree of life. PLoS Biol. 4(11):e352.
+
